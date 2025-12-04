@@ -1,0 +1,44 @@
+import React from "react";
+import { motion } from "framer-motion";
+import { Mail, CheckCircle, Cpu, Clock, Users } from "lucide-react";
+// Si usas shadcn/ui en tu proyecto, puedes reemplazar algunos elementos por los componentes (Card, Button, Input, etc.)
+
+export default function LandingCursoIA() {
+  const features = [
+    { icon: Cpu, title: "IA práctica", desc: "Herramientas y prompts que puedes aplicar hoy mismo." },
+    { icon: Clock, title: "Ahorra tiempo", desc: "Flujos que automatizan tareas repetitivas y mejoran tu ritmo." },
+    { icon: Users, title: "Colaboración", desc: "Cómo integrar IA en equipos y procesos de trabajo." },
+    { icon: CheckCircle, title: "Resultados medibles", desc: "Métricas y casos reales para demostrar ROI." }
+  ];
+
+  const curriculum = [
+    { week: 1, title: "Fundamentos: qué es IA y cómo pensar en prompts" },
+    { week: 2, title: "Automatización de tareas: correo, calendario y notas" },
+    { week: 3, title: "IA en tu stack: APIs, integraciones y low-code" },
+    { week: 4, title: "Estrategia personal y del equipo; métricas" }
+  ];
+
+  return (
+    <div className="min-h-screen bg-gray-50 text-gray-900">
+      {/* Hero */}
+      <header className="bg-white shadow-sm">
+        <div className="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between">
+          <div className="flex items-center gap-4">
+            <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-indigo-600 to-teal-400 flex items-center justify-center text-white font-bold">IA</div>
+            <div>
+              <h1 className="text-lg font-semibold">Curso IA para la Productividad</h1>
+              <p className="text-sm text-gray-600">Domina herramientas y flujos para trabajar mejor en menos tiempo</p>
+            </div>
+          </div>
+          <nav className="hidden md:flex gap-6 items-center text-sm">
+            <a href="#curriculum" className="hover:underline">Temario</a>
+            <a href="#instructor" className="hover:underline">Instructor</a>
+            <a href="#precios" className="font-medium bg-indigo-600 text-white px-4 py-2 rounded-md">Inscribirme</a>
+          </nav>
+        </div>
+      </header>
+
+      <main className="max-w-6xl mx-auto px-6 py-12">
+        <section className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+          <motion.div initial={{ x: -30, opacity: 0 }} animate={{ x: 0, opacity: 1 }} transition={{ duration: 0.6 }}>
+            <h2 className="text-4xl font-bold leading-tight">Acelera tu pr
